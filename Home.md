@@ -8,7 +8,7 @@ You can also contribute to develop my repository here
 
 Where you will find me?
 
-Here is my location: , copy my *.CRX file and keep it with you somewhere safe 
+Here is my location: [Download Me ](https://docs.google.com/uc?authuser=0&id=0B8rMzTMqbqlCNlFHcW40Xy1oTzg&export=download), copy my *.CRX file and keep it with you somewhere safe 
 Note: Soon I will be added to Chrome Web Store 
 
 How you can add me to your Chrome browser?
