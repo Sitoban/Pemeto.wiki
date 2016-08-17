@@ -1,1 +1,1 @@
->Because Your Application Should Have Better Performance  
+>Because Your Application Should Perform Better
