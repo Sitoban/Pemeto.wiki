@@ -3,8 +3,6 @@ Hi There!! I Am Pemeto
 
 My Dad call me Performance Measurement Tool Because I do measure performance of the applications you develop, and I come pretty handy to operate and being a Chrome Extension i am easy to install as well. 
 
-You can also contribute to develop my repository here 
- https://github.com/Sitoban/Pemeto.git
 
 Where you will find me?
 
@@ -31,7 +29,8 @@ Simple steps to Measure Performance
 
 
 
-
+You can also help me evolve by contributing to my repository here 
+ https://github.com/Sitoban/Pemeto.git
 
 
 
