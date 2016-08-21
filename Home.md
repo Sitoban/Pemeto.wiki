@@ -1,7 +1,7 @@
 Hi There!! I Am Pemeto     
        ![Me](http://files.softicons.com/download/internet-cons/halloween-avatars-icons-by-deleket/png/128/Alien%203.png)
 
-My Dad call me Performance Measurement Tool Because I do measure performance of the applications you develop, and I come pretty handy to operate. 
+My Dad call me Performance Measurement Tool Because I do measure performance of the applications you develop, and I come pretty handy to operate and being a Chrome Extension i am easy to install as well. 
 
 You can also contribute to develop my repository here 
  https://github.com/Sitoban/Pemeto.git
