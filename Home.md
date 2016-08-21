@@ -27,7 +27,7 @@ Simple steps to Measure Performance
 
 3.	Perform the operation for which you want me to measure the performance.
 
-4.	Hit me again to stop the recording, in case you don’t like violence then you can stop me by pressing Ctrl+Shift+5.
+4.	Hit me again to stop the recording, you can also stop me by pressing Ctrl+Shift+1.
 
 
 
