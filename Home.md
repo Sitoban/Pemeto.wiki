@@ -27,7 +27,7 @@ Simple steps to Measure Performance
 
 4.	Click me again to stop the recording, you can also stop me by pressing Ctrl+Shift+1.
 
-5.      Now Open console using F12, and you will find the total time 
+Now Open console using F12, and you will find the total time 
 
 
 
