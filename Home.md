@@ -19,13 +19,15 @@ How I can help you measure performance?
 
 Simple steps to Measure Performance 
 
-1.	You can see me at your chrome toolbar, Now Open console using F12.
+1.	You can see me at your chrome toolbar,
 
-2.	Hit Me Once when you want to start your recording.
+2.	Click Me Once when you want to start your recording or Press Ctrl+Shift+1.
 
 3.	Perform the operation for which you want me to measure the performance.
 
-4.	Hit me again to stop the recording, you can also stop me by pressing Ctrl+Shift+1.
+4.	Click me again to stop the recording, you can also stop me by pressing Ctrl+Shift+1.
+
+5.      Now Open console using F12, and you will find the total time 
 
 
 
